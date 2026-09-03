@@ -40,7 +40,7 @@ CampusIQ/
 ├── agent_tools.py       # Agent 工具：天气 / 课表 / 考试 / 规章
 ├── session_manager.py   # 会话与用户状态
 ├── data/
-│   ├── documents/       # 预置知识库文档，启动时自动载入
+│   ├── documents/       # 示例知识库文档（虚构内容），启动时自动载入
 │   ├── schedule_data.py # 课表数据
 │   └── exam_data.py     # 考试数据
 ├── requirements.txt
@@ -67,5 +67,6 @@ CampusIQ/
 ## 说明
 
 - 仓库不含 `.env`、虚拟环境和向量库；课表 / 考试 / 用户数据均为演示用。
+- `data/documents/校园服务手册.txt` 是虚构的示例知识库文档，替换成自己的文档后在「知识库管理」页重建即可。
 - 更换模型只需修改 `config.py` 中的 `LLM_MODEL` 与 `EMBEDDING_MODEL`。
 - 天气工具使用公开的第三方天气接口，无需额外 Key。
