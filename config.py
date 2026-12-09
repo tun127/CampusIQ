@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 DASHSCOPE_API_KEY = os.getenv("DASHSCOPE_API_KEY", "")
-LLM_MODEL = "qwen3.7-plus"
+LLM_MODEL = "qwen-plus"
 LLM_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
 EMBEDDING_MODEL = "text-embedding-v1"
 
